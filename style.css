@@ -738,24 +738,43 @@ img {
     color: var(--sky);
 }
 
+
+/* CONTACT SOCIAL ICONS */
+
 .contact-socials {
     display: flex;
+    align-items: center;
     flex-wrap: wrap;
-    gap: 35px;
+    gap: 18px;
 
     margin-top: 70px;
 }
 
 .contact-socials a {
-    color: var(--muted);
-    font-size: 12px;
-    font-weight: 600;
+    width: 46px;
+    height: 46px;
 
-    transition: color 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--muted);
+    font-size: 19px;
+
+    border: 1px solid var(--border);
+    border-radius: 50%;
+
+    transition: all 0.35s ease;
 }
 
 .contact-socials a:hover {
-    color: var(--sky);
+    color: white;
+    background: var(--blue);
+    border-color: var(--blue);
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 8px 22px rgba(18, 97, 255, 0.25);
 }
 
 
@@ -1399,4 +1418,13 @@ img {
 
 .back-to-top {
     cursor: pointer;
+}
+
+
+/* HIDE EMOJIS ON MOBILE */
+
+@media (max-width: 760px) {
+    .emoji {
+        display: none !important;
+    }
 }
